@@ -6,7 +6,7 @@
     append: true
 
 - name: Pull reviewed application image
-  community.docker.docker_image:
+  community.docker.docker_imag:
     name: "{{ app_image }}"
     tag: "{{ app_tag }}"
     source: pull
